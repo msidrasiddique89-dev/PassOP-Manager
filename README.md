@@ -39,7 +39,7 @@ screens.
 ## 📦 Installation
 1. Clone the repo: 
 ```bash
-git clone https://github.com/aiyu-dev/PassOP-Manager.git
+git clone https://github.com/msidrasiddique89-dev/PassOP-Manager.git
 ```
 2. Go into the project folder:
 ```bash
@@ -74,6 +74,6 @@ following the tutorial by [CodeWithHarry](https://www.youtube.com/@CodeWithHarry
 *Sidra Siddique*
  web Developer | Computer Science Student
 
-- GitHub:msidrasiddique89-dev
+- GitHub: [https://msidrasiddique89-dev]
 
 ⭐ If you like this project, consider giving it a star!
