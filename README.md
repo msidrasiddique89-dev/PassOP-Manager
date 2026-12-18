@@ -74,6 +74,6 @@ following the tutorial by [CodeWithHarry](https://www.youtube.com/@CodeWithHarry
 *Sidra Siddique*
  web Developer | Computer Science Student
 
-- GitHub: [msidrasiddique89-dev]([(https://github.com/msidrasiddique89-dev])
+- GitHub:msidrasiddique89-dev
 
 ⭐ If you like this project, consider giving it a star!
