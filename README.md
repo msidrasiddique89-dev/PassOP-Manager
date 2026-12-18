@@ -71,9 +71,9 @@ This project was built as part of my learning journey,
 following the tutorial by [CodeWithHarry](https://www.youtube.com/@CodeWithHarry). I typed and built the complete project myself while learning React, localStorage, and deployment.
 
 # 👩‍💻 Author
-*Ayesha Shahzad*
-Frontend Developer | Computer Science Student
+*Sidra Siddique*
+ web Developer | Computer Science Student
 
-- GitHub: [aiyu-dev](https://github.com/aiyu-dev)
+- GitHub: [msidrasiddique89-dev]([(https://github.com/msidrasiddique89-dev])
 
 ⭐ If you like this project, consider giving it a star!
