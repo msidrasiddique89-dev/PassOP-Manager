@@ -11,7 +11,7 @@ real, sensitive passwords.
 [View the Live Project Here](https://pass-op-manager.vercel.app/)
 
 # 📸 Screenshots
-![Home screen](./src/assets/Home.png)
+![Home screen](./src/assets/PassOP.png)
 
 ## ✨ Key Features
 - **Add Credentials:** Save website URL, username,
